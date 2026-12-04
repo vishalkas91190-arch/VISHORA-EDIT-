@@ -1,0 +1,6 @@
+{
+  "name": "VISHORA AI",
+  "description": "Upload your photos and video clips, let AI select the sharpest frames and best moments, and merge them into a cinematic video montage with Ken Burns motion, transitions, and music.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
